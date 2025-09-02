@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dimas Raditya Permana - Informatics Student</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="assets/icon-web.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">Dimas Raditya Permana</a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="dropdown">
+                    <a href="#portfolio" class="nav-link">Portfolio</a>
+                    <div class="dropdown-content">
+                        <a href="#ui-design">UI Design</a>
+                        <a href="#web-design">Web Design</a>
+                    </div>
+                </li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <div class="content-wrapper">
+            <section class="hero-section" id="home">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">UI/UX Design</h1>
+                        <p class="hero-subtitle">Designing user interfaces that inspire and engage</p>
+                        <p class="hero-description">
+                            I am a 5th semester Informatics student passionate about UI/UX design and DevOps. I focus on creating intuitive user interfaces and seamless user experiences, while also leveraging DevOps practices to deliver reliable and efficient digital solutions.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                            <a href="#portfolio" class="btn btn-secondary">View Portfolio</a>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="floating-cards">
+                            <div class="design-card card-1">UI</div>
+                            <div class="design-card card-2">UX</div>
+                            <div class="design-card card-3">Design</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <article id="about" class="about-section">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Passionate about UI/UX and DevOps, blending design and technology for impactful user experiences</p>
+                </div>
+
+                <div class="about-content">
+                    <p>
+                        I am a 5th semester Informatics student passionate about UI/UX Design and DevOps. My focus is on creating user-centered digital experiences that are both intuitive and impactful.
+                    </p>
+                    <p>
+                        I actively expand my skills in design, user research, and prototyping. My aim is to deliver engaging, accessible, and effective interfaces for diverse users.
+                    </p>
+                </div>
+
+                <div class="stats-container" id="statsContainer">
+                    <!-- Stats will be populated by JavaScript -->
+                </div>
+            </article>
+
+            <article id="experience" class="experience-section">
+                <div class="section-header">
+                    <h2 class="section-title">Experience</h2>
+                    <p class="section-subtitle">My journey in design and technology</p>
+                </div>
+
+                <div class="timeline-container" id="timelineContainer">
+                    <!-- Timeline will be populated by JavaScript -->
+                </div>
+            </article>
+
+            <article id="portfolio" class="portfolio-section">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Work</h2>
+                    <p class="section-subtitle">Selected projects that showcase my skills</p>
+                </div>
+
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ui-design">UI Design</button>
+                    <button class="filter-btn" data-filter="web-design">Web Design</button>
+                </div>
+
+                <div class="portfolio-grid" id="portfolioGrid">
+                    <!-- Portfolio items will be populated by JavaScript -->
+                </div>
+            </article>
+
+            <article id="skills" class="skills-section">
+                <div class="section-header">
+                    <h2 class="section-title">Skills & Expertise</h2>
+                    <p class="section-subtitle">Tools and technologies I work with</p>
+                </div>
+
+                <div class="skills-grid" id="skillsGrid">
+                    <!-- Skills will be populated by JavaScript -->
+                </div>
+            </article>
+
+            <article id="contact" class="contact-section">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Collaborate Something Amazing</h2>
+                    <p class="section-subtitle">Ready to start your next project? Let's talk!</p>
+                </div>
+
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>dimasradityapermana04@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p>+62 851-5629-3176</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>Samarinda, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Company (Optional)</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="form-group">
+                            <label for="project">Project Type</label>
+                            <select id="project" name="project" required>
+                                <option value="">Select project type</option>
+                                <option value="ui-design">UI Design</option>
+                                <option value="web-design">Web Design</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Project Details</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+                    </form>
+                </div>
+            </article>
+        </div>
+
+        <aside class="sidebar">
+            <div class="profile-card">
+                <div class="profile-header">
+                    <img src="assets/1x1.jpg"
+                        alt="Dimas Raditya Permana" class="profile-image">
+                    <div class="profile-info">
+                        <h3 class="profile-name">Dimas Raditya Permana</h3>
+                        <p class="profile-title">Undergraduate Informatics Student</p>
+                        <div class="profile-status">
+                            <span class="status-indicator"></span>
+                            <span class="status-text">Available for new projects</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Experience</span>
+                        <span class="detail-value">1 Years</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Projects Completed</span>
+                        <span class="detail-value">4</span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-value">Samarinda, ID</span>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/dimasradityapermana" class="social-link" title="LinkedIn">
+                        <img src="assets/linkedin.png" alt="LinkedIn" width="24" height="24">
+                    </a>
+                    <a href="https://www.instagram.com/dimasradityapermana" class="social-link" title="Instagram">
+                        <img src="assets/instagram.png" alt="Instagram" width="24" height="24">
+                    </a>
+                    <a href="https://github.com/dimasradityapermana" class="social-link" title="GitHub">
+                        <img src="assets/github.png" alt="GitHub" width="24" height="24">
+                    </a>
+                    <a href="https://discord.com/invite/your-discord-invite" class="social-link" title="Discord">
+                        <img src="assets/discord.png" alt="Discord" width="24" height="24">
+                    </a>
+                </div>
+
+                <div class="download-cv">
+                    <a href="assets/cv.pdf" class="btn btn-outline btn-full" download>Download CV</a>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Dimas Raditya Permana</h4>
+                <p>Passionate about UI/UX and DevOps, blending design and technology for impactful user experiences.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <div class="footer-social">
+                    <a href="#" class="footer-social-link">LinkedIn</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Dimas Raditya Permana. All rights reserved.</p>
+            <p>Designed & developed with using basic web technologies</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
